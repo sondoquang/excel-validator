@@ -1,0 +1,31 @@
+# Excel Validator App - Core Requirements
+# Tested on Python 3.11+ / Windows, macOS, Linux
+
+# Core Django Framework
+Django==4.2.11
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+python-decouple==3.8
+
+# Database
+psycopg2-binary==2.9.9
+
+# Excel Processing
+pandas==2.2.0
+openpyxl==3.1.2
+xlrd==2.0.1
+
+# Async Task Queue
+celery==5.3.6
+redis==5.0.1
+django-celery-beat==2.6.0
+django-celery-results==2.5.1
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+
+# Image Processing
+Pillow==10.2.0
+
+# Email Validation (optional)
+email-validator==2.1.0

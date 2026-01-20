@@ -1,0 +1,46 @@
+# Core Django - Using Django 4.2 LTS for compatibility
+Django==4.2.11
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+python-decouple==3.8
+
+# Database
+psycopg2-binary==2.9.9
+
+# Excel Processing
+pandas==2.2.0
+openpyxl==3.1.2
+xlrd==2.0.1
+
+# Async Tasks
+celery==5.3.6
+redis==5.0.1
+django-celery-beat==2.6.0
+django-celery-results==2.5.1
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+
+# File Storage (optional - comment out if not using S3)
+# boto3==1.34.34
+# django-storages==1.14.2
+
+# Utilities
+Pillow==10.2.0
+
+# Email validation (optional but recommended)
+email-validator==2.1.0
+
+# Testing (optional - uncomment if needed)
+# pytest==7.4.4
+# pytest-django==4.7.0
+# factory-boy==3.3.0
+
+# Development (optional - uncomment if needed)
+# django-extensions==3.2.3
+# ipython==8.20.0
+
+# REMOVED - Causing conflicts:
+# pandera==0.18.0  # Has multimethod dependency issues
+# pydantic==2.5.3  # Not strictly needed
+# python-magic==0.4.27  # Platform-specific issues

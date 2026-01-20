@@ -1,0 +1,33 @@
+# Minimal Requirements - Core functionality only
+# Use this for faster installation
+
+# Core Django
+Django==4.2.11
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+python-decouple==3.8
+
+# Database
+psycopg2-binary==2.9.9
+
+# Excel Processing
+pandas==2.2.0
+openpyxl==3.1.2
+
+# Async Tasks
+celery==5.3.6
+redis==5.0.1
+django-celery-beat==2.6.0
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+
+# Utilities
+Pillow==10.2.0
+
+# Optional - Install if needed
+# pandera==0.18.0  # Advanced data validation
+# pydantic==2.5.3  # Data validation
+# email-validator==2.1.0  # Email validation
+# django-storages==1.14.2  # S3 storage support
+# boto3==1.34.34  # AWS SDK
